@@ -13,3 +13,16 @@ https://picks.cbssports.com/college-basketball/ncaa-tournament/bracket/pools/kbx
 The id is: 'kbxw63b2gezdknbsgqyds===' or 'kbxw63b2gezdknbsgqyds'
 (the === can be left in or out)
 
+You can initialize your league like this:
+
+    import cbs_sports_api
+
+    my_league = cbs_sports_api.League(pool_id='kbxw63b2gezdknbsgqyds')
+
+and then for example to print the pool name you would do this:
+
+    print(my_league.pool.pool_name)
+
+which returns:
+
+    JD's Dance
